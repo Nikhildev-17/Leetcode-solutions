@@ -89,6 +89,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
+| [1712-ways-to-split-array-into-three-subarrays](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [1765-map-of-highest-peak](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1765-map-of-highest-peak) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -118,6 +119,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0658-find-k-closest-elements](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0876-middle-of-the-linked-list](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
+| [1712-ways-to-split-array-into-three-subarrays](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -195,6 +197,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0875-koko-eating-bananas](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
+| [1712-ways-to-split-array-into-three-subarrays](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 ## Sorting
 |  |
 | ------- |
@@ -251,6 +254,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0724-find-pivot-index](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0930-binary-subarrays-with-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1712-ways-to-split-array-into-three-subarrays](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [1991-find-the-middle-index-in-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
 ## Dynamic Programming
