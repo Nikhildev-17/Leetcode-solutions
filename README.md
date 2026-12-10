@@ -99,6 +99,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2596-check-knight-tour-configuration](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
 | [2784-check-if-array-is-good](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3975-filter-occupied-intervals](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3975-filter-occupied-intervals) |
 ## Two Pointers
@@ -643,11 +644,13 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0572-subtree-of-another-tree) |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 ## Hash Function
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0572-subtree-of-another-tree) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -752,6 +755,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
