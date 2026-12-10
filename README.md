@@ -96,6 +96,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1991-find-the-middle-index-in-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2256-minimum-average-difference](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2596-check-knight-tour-configuration](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2596-check-knight-tour-configuration) |
 | [2784-check-if-array-is-good](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -153,6 +154,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0930-binary-subarrays-with-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [2295-replace-elements-in-an-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2784-check-if-array-is-good](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 ## Math
 |  |
@@ -180,6 +182,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0846-hand-of-straights](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0846-hand-of-straights) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1382-balance-a-binary-search-tree](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -201,6 +204,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1004-max-consecutive-ones-iii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1631-path-with-minimum-effort](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1631-path-with-minimum-effort) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1712-ways-to-split-array-into-three-subarrays) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## Sorting
 |  |
 | ------- |
@@ -217,6 +221,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0973-k-closest-points-to-origin](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
+| [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2784-check-if-array-is-good](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [3975-filter-occupied-intervals](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3975-filter-occupied-intervals) |
 ## Recursion
