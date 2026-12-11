@@ -124,6 +124,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0719-find-k-th-smallest-pair-distance](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0876-middle-of-the-linked-list](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1712-ways-to-split-array-into-three-subarrays) |
+| [3983-subsequence-after-one-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -339,6 +340,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1092-shortest-common-supersequence](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [3983-subsequence-after-one-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Matrix
 |  |
 | ------- |
