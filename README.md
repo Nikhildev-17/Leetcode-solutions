@@ -101,6 +101,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [2784-check-if-array-is-good](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3975-filter-occupied-intervals](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3975-filter-occupied-intervals) |
 ## Two Pointers
 |  |
@@ -173,6 +174,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0670-maximum-swap](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0670-maximum-swap) |
 | [0973-k-closest-points-to-origin](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [2652-sum-multiples](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2652-sum-multiples) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
@@ -185,6 +187,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1382-balance-a-binary-search-tree](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1382-balance-a-binary-search-tree) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -225,6 +228,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2784-check-if-array-is-good](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2784-check-if-array-is-good) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3975-filter-occupied-intervals](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3975-filter-occupied-intervals) |
 ## Recursion
 |  |
