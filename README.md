@@ -104,6 +104,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [3036-number-of-subarrays-that-match-a-pattern-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3036-number-of-subarrays-that-match-a-pattern-ii) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3975-filter-occupied-intervals](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3975-filter-occupied-intervals) |
 ## Two Pointers
 |  |
@@ -310,6 +311,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Sliding Window
 |  |
 | ------- |
