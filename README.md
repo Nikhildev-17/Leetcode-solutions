@@ -139,6 +139,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0037-sudoku-solver](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0076-minimum-window-substring](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0127-word-ladder](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -327,6 +328,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0424-longest-repeating-character-replacement) |
@@ -350,6 +352,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0044-wildcard-matching](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0072-edit-distance) |
+| [0076-minimum-window-substring](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0131-palindrome-partitioning) |
