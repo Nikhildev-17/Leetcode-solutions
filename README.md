@@ -178,6 +178,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0050-powx-n](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0096-unique-binary-search-trees) |
+| [0319-bulb-switcher](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0523-continuous-subarray-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
@@ -834,4 +835,8 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
