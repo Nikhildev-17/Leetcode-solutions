@@ -184,6 +184,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0523-continuous-subarray-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0670-maximum-swap](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [2652-sum-multiples](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2652-sum-multiples) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -277,6 +278,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | ------- |
 | [0078-subsets](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0090-subsets-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -466,6 +468,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0572-subtree-of-another-tree](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0572-subtree-of-another-tree) |
 | [0606-construct-string-from-binary-tree](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0606-construct-string-from-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0733-flood-fill) |
@@ -500,6 +503,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0542-01-matrix](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0733-flood-fill) |
