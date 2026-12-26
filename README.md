@@ -99,6 +99,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1991-find-the-middle-index-in-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2140-solving-questions-with-brainpower](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2256-minimum-average-difference](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -333,6 +334,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2140-solving-questions-with-brainpower](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2262-total-appeal-of-a-string](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Sliding Window
