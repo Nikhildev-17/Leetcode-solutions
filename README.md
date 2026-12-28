@@ -96,6 +96,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [1765-map-of-highest-peak](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1765-map-of-highest-peak) |
+| [1854-maximum-population-year](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1991-find-the-middle-index-in-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -300,6 +301,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1208-get-equal-substrings-within-budget](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1208-get-equal-substrings-within-budget) |
 | [1712-ways-to-split-array-into-three-subarrays](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1712-ways-to-split-array-into-three-subarrays) |
 | [1732-find-the-highest-altitude](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
+| [1854-maximum-population-year](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [1991-find-the-middle-index-in-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [2256-minimum-average-difference](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -617,6 +619,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [1854-maximum-population-year](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1854-maximum-population-year) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
