@@ -83,6 +83,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0973-k-closest-points-to-origin](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0973-k-closest-points-to-origin) |
 | [0983-minimum-cost-for-tickets](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0983-minimum-cost-for-tickets) |
 | [0994-rotting-oranges](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0994-rotting-oranges) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1020-number-of-enclaves) |
@@ -288,6 +289,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0078-subsets](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0090-subsets-ii) |
 | [0672-bulb-switcher-ii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -298,6 +300,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0724-find-pivot-index](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1109-corporate-flight-bookings) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1208-get-equal-substrings-within-budget) |
@@ -362,6 +365,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0904-fruit-into-baskets](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 | [1004-max-consecutive-ones-iii](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1208-get-equal-substrings-within-budget) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -617,6 +621,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0239-sliding-window-maximum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 ## Counting
 |  |
 | ------- |
@@ -847,6 +852,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0139-word-break) |
+| [0995-minimum-number-of-k-consecutive-bit-flips](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0995-minimum-number-of-k-consecutive-bit-flips) |
 ## Data Stream
 |  |
 | ------- |
