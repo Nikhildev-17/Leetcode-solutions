@@ -102,6 +102,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1991-find-the-middle-index-in-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1991-find-the-middle-index-in-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2140-solving-questions-with-brainpower](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2140-solving-questions-with-brainpower) |
 | [2256-minimum-average-difference](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2256-minimum-average-difference) |
@@ -172,6 +173,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [0904-fruit-into-baskets](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -399,6 +401,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1208-get-equal-substrings-within-budget](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1208-get-equal-substrings-within-budget) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1844-replace-all-digits-with-characters](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2262-total-appeal-of-a-string](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -627,6 +630,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1854-maximum-population-year](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1854-maximum-population-year) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
