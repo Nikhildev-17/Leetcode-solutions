@@ -780,6 +780,7 @@ Collection of LeetCode solutions covering Data Structures and Algorithms, writte
 | [1192-critical-connections-in-a-network](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1584-min-cost-to-connect-all-points](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1584-min-cost-to-connect-all-points) |
+| [1791-find-center-of-star-graph](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Nikhildev-17/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Topological Sort
 |  |
